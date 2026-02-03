@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For You ❤️</title>
+<style>
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+.box {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  width: 320px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+h2 { color: #ff4d6d; }
+.task {
+  margin: 10px 0;
+  text-align: left;
+}
+button {
+  background: #ff4d6d;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 20px;
+  cursor: pointer;
+  margin-top: 15px;
+}
+button:disabled {
+  background: gray;
+}
+#wish {
+  display: none;
+  margin-top: 15px;
+  color: #e6005c;
+  font-weight: bold;
+}
+</style>
+</head>
+<body>
+
+<div class="box">
+  <h2>Hey ❤️</h2>
+  <p>Ek chhota sa surprise hai tumhare liye 😊  
+  Pehle ye cute tasks complete karo 👇</p>
+
+  <div class="task">
+    <input type="checkbox" onclick="checkTasks()"> Muskurana 😄
+  </div>
+  <div class="task">
+    <input type="checkbox" onclick="checkTasks()"> Mujhe yaad karna 💭
+  </div>
+  <div class="task">
+    <input type="checkbox" onclick="checkTasks()"> Apna din acha banana 🌸
+  </div>
+
+  <button id="btn" disabled onclick="showWish()">Last Message 💌</button>
+
+  <div id="wish">
+    💖 Tum meri zindagi ki ek bahut pyari wajah ho.  
+    Hamesha khush raho aur muskurate raho ✨
+  </div>
+</div>
+
+<script>
+function checkTasks() {
+  const checks = document.querySelectorAll("input[type='checkbox']");
+  let done = true;
+  checks.forEach(c => { if (!c.checked) done = false; });
+  document.getElementById("btn").disabled = !done;
+}
+
+function showWish() {
+  document.getElementById("wish").style.display = "block";
+}
+</script>
+
+</body>
+</html>
