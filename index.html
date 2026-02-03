@@ -65,23 +65,3 @@ button:disabled {
   <button id="btn" disabled onclick="showWish()">Last Message 💌</button>
 
   <div id="wish">
-    💖 Tum meri zindagi ki ek bahut pyari wajah ho.  
-    Hamesha khush raho aur muskurate raho ✨
-  </div>
-</div>
-
-<script>
-function checkTasks() {
-  const checks = document.querySelectorAll("input[type='checkbox']");
-  let done = true;
-  checks.forEach(c => { if (!c.checked) done = false; });
-  document.getElementById("btn").disabled = !done;
-}
-
-function showWish() {
-  document.getElementById("wish").style.display = "block";
-}
-</script>
-
-</body>
-</html>
